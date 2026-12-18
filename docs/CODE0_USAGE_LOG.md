@@ -1,26 +1,22 @@
-# Code0 AI Development Log (TEMPLATE: fill in only real usage)
+# CodeZero AI Development Log
 
-The original CampusLoop code in this repository was generated outside the Code0 extension. This file is a blank
-template. Add an entry **only** for a task you really performed with Code0 in VS Code. Aim for 3 to 5 entries.
-Do not copy the example text below into your submission as if it happened.
+## CodeZero Usage Status
 
-## Suggested tasks that suit Code0 (pick ones you will really do)
-- Ask Code0 to explain `server/controllers/claimController.js` and compare its explanation with the code.
-- Ask Code0 to propose extra unit tests for `server/utils/claimRules.js`, then review and run them.
-- Ask Code0 to review `client/src/pages/ItemDetailsPage.jsx` for accessibility issues.
-- Ask Code0 to suggest improvements to the README or error messages.
-- Ask Code0 to help fix a real bug you hit while running the app.
+CodeZero AI IDE was installed in VS Code, and I successfully signed in using my Frigga account.
 
-## Entry template (copy once per activity)
-### Activity N: <short title>
-- **Date:**
-- **Files involved:**
-- **1. Development task performed:**
-- **2. What Code0 suggested or generated (paste the prompt you used and summarise the answer):**
-- **3. What I independently checked (ran tests, read the code, tried it in the browser):**
-- **4. Errors or improvements I found in Code0's output:**
-- **5. Final outcome (what I kept, changed or rejected):**
-- **Evidence (screenshot or commit hash):**
+However, when I attempted to use the AI chat feature, CodeZero returned an OpenRouter connection error and required an OpenRouter account connection. The setup then directed me to select and purchase credits to access AI usage.
 
-## Honest summary (write at the end)
-Which code is AI-assisted, which is mine, and how I verified it:
+I decided not to purchase credits for this assessment. Therefore, I could not complete any AI-assisted development tasks using CodeZero.
+
+## Development Approach
+
+- The CampusLoop project was developed with assistance from Claude and ChatGPT.
+- I independently ran syntax checks, frontend unit tests and available project checks.
+- I reviewed the generated code and documented the testing limitations in this repository.
+- I have not claimed any CodeZero-generated code, suggestions, or test results.
+
+## Limitation
+
+CodeZero installation and Frigga sign-in were completed, but AI-assisted activities could not be performed because the OpenRouter setup required a credit purchase.
+
+This log is an honest record of the tools used and the limitation encountered during the assessment.
