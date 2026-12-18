@@ -3,8 +3,7 @@
 CampusLoop is a full-stack MERN web application where students report lost items, list found items,
 search the board and send ownership claims. The finder reviews each claim and approves or rejects it.
 
-> **Project status:** all code was written and statically checked, and the pure business-logic unit tests pass.
-> The full app (MongoDB + API + browser UI) has **not yet been run end-to-end by the author of this repository**.
+> **Project status:** Project status: The application has been developed with the core MERN features implemented. Frontend build, lint checks and available unit tests have been completed. The application was launched locally and screenshots were captured. Full end-to-end API testing with MongoDB remains to be completed. Refer to docs/TESTING.md for testing instructions and results.
 > Follow [docs/TESTING.md](docs/TESTING.md) to run and record the real results before submitting.
 
 ## Problem statement
@@ -32,8 +31,7 @@ ownership, and let the finder approve or reject. Approving marks the item **Retu
 | Backend | Node.js, Express 4, JavaScript |
 | Database | MongoDB, Mongoose 8 |
 | Security | bcryptjs (bcrypt algorithm), jsonwebtoken, helmet, cors, express-rate-limit |
-| Tooling | Git/GitHub, Postman or curl, VS Code, Code0 extension, `node:test` + supertest |
-
+| Tooling | Git/GitHub, Postman or curl, VS Code, Claude, ChatGPT, node:test + supertest|
 > **Why `bcryptjs`?** It implements the same bcrypt algorithm in pure JavaScript, so `npm install` works on every
 > OS without a C++ build toolchain.
 
