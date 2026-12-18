@@ -1,0 +1,15 @@
+CAMPUSLOOP - 3 STEPS (Windows)
+
+STEP 1. Open the file  server\.env  in Notepad.
+        Find the line starting with MONGO_URI=
+        Replace USERNAME and PASSWORD with your MongoDB Atlas database user and password.
+        Save the file.  (Change nothing else.)
+
+STEP 2. Double-click  1_INSTALL.bat   and wait until it says DONE.
+
+STEP 3. Double-click  2_RUN.bat   and wait until you see "MongoDB connected".
+        Then open  http://localhost:5173  in your browser.
+
+LOGIN:  aarav@campusloop.test   password: Password@123
+
+Need Node.js first? Install the LTS version from nodejs.org (one time).
