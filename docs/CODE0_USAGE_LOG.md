@@ -4,8 +4,7 @@
 
 CodeZero AI IDE was installed in VS Code, and I successfully signed in using my Frigga account.
 
-However, when I attempted to use the AI chat feature, CodeZero returned an OpenRouter connection error and asked me to connect an OpenRouter account. The setup then redirected me to a credit selection screen.
-I decided not to purchase credits for this assessment. Therefore, I could not complete any AI-assisted development tasks using CodeZero.
+However, when I attempted to use the AI chat feature, CodeZero returned an OpenRouter connection error and asked me to connect an OpenRouter account. The setup then redirected me to a credit selection screen. I decided not to purchase credits for this assessment. Therefore, I could not complete any AI-assisted development tasks using CodeZero.
 
 ## Development Approach
 
@@ -16,6 +15,6 @@ I decided not to purchase credits for this assessment. Therefore, I could not co
 
 ## Limitation
 
+CodeZero installation and Frigga sign-in were completed, but AI-assisted development activities could not be performed because I did not proceed with the OpenRouter credit selection.
 
-CodeZero installation and Frigga sign-in were completed, but I did not proceed with the OpenRouter credit purchase. Therefore, I could not complete AI-assisted activities using CodeZero.
-This log is an honest record of the tools used and the limitation encountered during the assessment.
+This log honestly records the tools used and the limitation encountered during the assessment.
