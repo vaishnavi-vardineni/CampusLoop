@@ -3,8 +3,7 @@
 CampusLoop is a full-stack MERN web application where students report lost items, list found items,
 search the board and send ownership claims. The finder reviews each claim and approves or rejects it.
 
-> **Project status:** Project status: The application has been developed with the core MERN features implemented. Frontend build, lint checks and available unit tests have been completed. The application was launched locally and screenshots were captured. Full end-to-end API testing with MongoDB remains to be completed. Refer to docs/TESTING.md for testing instructions and results.
-> Follow [docs/TESTING.md](docs/TESTING.md) to run and record the real results before submitting.
+> **Project status:** Project status: Core MERN features have been implemented. Frontend build, lint checks and available unit tests have been completed. The application has been launched locally and screenshots have been captured. Full end-to-end API testing with MongoDB remains to be completed. Refer to docs/TESTING.md for details.
 
 ## Problem statement
 Students regularly lose ID cards, books, wallets, bottles and earphones on campus. There is no organised way to report
@@ -179,9 +178,11 @@ The manual checklist for the 12 required workflows (with curl/Postman examples) 
 - Category list is duplicated in `server/utils/constants.js` and `client/src/utils/constants.js`.
 - Automated API tests and the browser UI were not executed in the environment where this code was generated.
 
-## Code0 AI development experience
-See [docs/CODE0_USAGE_LOG.md](docs/CODE0_USAGE_LOG.md). It is a **template**: fill it in only with real Code0 sessions
-you performed yourself. Do not describe Code0 usage that did not happen.
+## Code0## AI Development Notes
+
+Development assistance: Claude and ChatGPT.
+
+For details, see [docs/CODE0_USAGE_LOG.md](docs/CODE0_USAGE_LOG.md).
 
 ## Interview preparation
 See [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
